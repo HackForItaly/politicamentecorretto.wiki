@@ -32,7 +32,7 @@ Verificato che non c'è lo cerca su [wikidata](wikidata), trova la sua scheda si
 Poi segue questi passi
 
 - scorre il  [foglio "unapromessa"](https://docs.google.com/spreadsheets/d/1nKi6X8UAqiyJjFXVwMbdL1HSeEIH9-Fb-XgQ49_NOOs/edit#gid=1347614870) verso il basso alla ricerca delle prime righe vuote
-- inserisce neolla colonna `wikidata` l'ID wikidata. 
+- inserisce neolla colonna `wikidata` l'ID wikidata.
 
 Inserndo ad esempio `Q505455` (è stato scelto volutamente non un politico), verranno poi compilati (se presenti) anche i campi con nome, account twitter e immagine.
 
@@ -48,11 +48,13 @@ E poi:
 
 - inserire Cognome e nome nel campo `nome`;
 - inserire "a mano" l'account twitter (senza il carattere `@`) nel campo `twitter`;
-- inserire "a mano" l'URL a una foto nel campo `immagine`.
+- inserire "a mano" l'URL a una foto nel campo `immagine`;
+- non si inserisce alcun ID, è già presente nella colonna `unapromessaID`.
 
 ## Caso 3 - candidata/o della XVII legislatura, ma senza info su foto e account twitter
 
 Si scorre il  [foglio "unapromessa"](https://docs.google.com/spreadsheets/d/1nKi6X8UAqiyJjFXVwMbdL1HSeEIH9-Fb-XgQ49_NOOs/edit#gid=1347614870) e si individua la riga della candidata/o e poi:
 
 - inserire "a mano" l'account twitter (senza il carattere `@`) nel campo `twitter`;
-- inserire "a mano" l'URL a una foto nel campo `immagine`.
+- inserire "a mano" l'URL a una foto nel campo `immagine`;
+- non si inserisce alcun ID, è già presente nella colonna `unapromessaID`.
