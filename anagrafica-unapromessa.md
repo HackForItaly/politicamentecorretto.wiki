@@ -19,9 +19,9 @@ Perché grazie ai dati anagrafici, verranno automaticamente arricchite le **sche
 
 Di base la redazione dovrà aggiungere alle varie issue l'ID di "unapromessa", presente nel [foglio "unapromessa"](https://docs.google.com/spreadsheets/d/1nKi6X8UAqiyJjFXVwMbdL1HSeEIH9-Fb-XgQ49_NOOs/edit#gid=1347614870) nella seconda colonna. Così come sotto.
 
-Se il candidato non è presente nell'anagrafica del **foglio "unapromessa"** dovrà seguire uno casi di sotto.
-
 ![immagine](https://user-images.githubusercontent.com/30607/35195473-3ff19eec-fec4-11e7-851e-5ff47b9e8612.png)
+
+Se il candidato non è presente nell'anagrafica del **foglio "unapromessa"**, o se mancano info su foto, account twitter, ecc., dovrà seguire uno casi di sotto.
 
 ## CASO 1 - candidata/o non della XVII legislatura, ma presente in wikidata
 
