@@ -1,1 +1,2 @@
 - [wikidata](wikidata)
+- [la gestione dell'anagrafica](anagrafica-unapromessa)
