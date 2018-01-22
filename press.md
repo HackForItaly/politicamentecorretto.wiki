@@ -9,4 +9,4 @@ In particolare per ogni press devono essere inserite queste informazioni in ques
   titolo: "Attivisti del post-terremoto (e Politicamente Corretto)"
   link: "https://www1.wdr.de/radio/cosmo/programm/sendungen/radio-colonia/il-tema/attivisti-post-terremoto-102.html"
 
-Se la pull request verrà accettata allora il press sarà pubblicato nella [relativa pagina (https://www.unapromessa.it/press/)
+Se la pull request verrà accettata allora il press sarà pubblicato nella [relativa pagina] (https://www.unapromessa.it/press/)
