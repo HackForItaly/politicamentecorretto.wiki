@@ -1,3 +1,5 @@
+# Label e categorie
+
 Il sistema di catalogazione delle promesse si basa sulle label che vengono assegnate alle issue inviate dalle utenti.
 
 Le label attualmente utilizzate si possono trovare qui: https://github.com/HackForItaly/politicamentecorretto_data/labels
