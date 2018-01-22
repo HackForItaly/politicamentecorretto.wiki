@@ -1,3 +1,4 @@
 - [wikidata](wikidata)
 - [la gestione dell'anagrafica](anagrafica-unapromessa)
 - [label e categorie](label-categorie)
+- [press](press)
