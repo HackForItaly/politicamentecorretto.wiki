@@ -12,3 +12,7 @@ correlate:
     - 55
     - ...altri numeri...
 </yamldata></pre>
+
+## NOTA BENE
+ 
+Prima del carattere `-`, **inserire sempre uno spazio**.
