@@ -15,4 +15,4 @@ correlate:
 
 ## NOTA BENE
  
-Prima del carattere `-`, **inserire sempre uno spazio**.
+Quando si inserisce il numero di una promessa correlata, prima del carattere `-`, **inserire sempre uno spazio**.
