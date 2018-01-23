@@ -2,3 +2,4 @@
 - [la gestione dell'anagrafica](anagrafica-unapromessa)
 - [label e categorie](label-categorie)
 - [press](press)
+- [promesse collegate](promesse-collegate)
