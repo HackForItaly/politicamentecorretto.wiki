@@ -8,4 +8,6 @@ Grazie al tuo contributo potremmo costruire un archivio strutturato, aperto e ac
 
 Per facilitare la raccolta e il monitoraggio ti chiediamo di **non segnalare promesse elettorali troppo generiche** ma il più possibile specifiche e su temi precisi. Inoltre, ai fini del progetto, ti saremo grati se ogni segnalazione contenesse **massimo 2 promesse elettorali, meglio una**.
 
-**Grazie!**"
+Infine **una raccomandazione**: prima di inviare una promessa [verifica sempre sul sito](https://www.unapromessa.it/promessa/) che se non sia già presente anche se proveniente da fonte diversa.
+
+**Grazie!**
